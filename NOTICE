@@ -1,0 +1,15 @@
+amaz-mcp
+(see LICENSE for this project's copyright)
+
+The Zepp login flow, endpoint list, payload decoding rules and sentinel
+values were ported to Go from zepp-mcp (https://github.com/DhavalBhimani44/zepp-mcp),
+Copyright (c) 2026 Dhaval Bhimani, released under the MIT License, and informed by
+huami-token (https://codeberg.org/argrento/huami-token), MIT License.
+
+internal/exdb/exercises.json and the exercise reference images downloaded at run
+time come from free-exercise-db (https://github.com/yuhonas/free-exercise-db),
+released into the public domain under the Unlicense.
+
+This project is not affiliated with, endorsed by, or supported by Zepp Health,
+Huami or Amazfit. It uses the private Zepp mobile API, which may change or break
+without notice. Not medical advice.
